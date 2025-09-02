@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardGame.Core", "CardGame.Core\CardGame.Core.csproj", "{651A7338-DA7B-4AFE-AFDC-09331658AA34}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blackjack.Console", "Blackjack.Console\Blackjack.Console.csproj", "{90EFBCAE-1E43-4329-8878-D86E2AA68F93}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardGame.Tests", "CardGame.Tests\CardGame.Tests.csproj", "{EC8B5146-A0B4-428C-B197-D7810057C96A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardGame.Blackjack", "CardGame.Blackjack\CardGame.Blackjack.csproj", "{6D4C5E35-61EE-45C4-9ED5-1DB91A9A3F1C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{651A7338-DA7B-4AFE-AFDC-09331658AA34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{651A7338-DA7B-4AFE-AFDC-09331658AA34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{651A7338-DA7B-4AFE-AFDC-09331658AA34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{651A7338-DA7B-4AFE-AFDC-09331658AA34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90EFBCAE-1E43-4329-8878-D86E2AA68F93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90EFBCAE-1E43-4329-8878-D86E2AA68F93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90EFBCAE-1E43-4329-8878-D86E2AA68F93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90EFBCAE-1E43-4329-8878-D86E2AA68F93}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC8B5146-A0B4-428C-B197-D7810057C96A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC8B5146-A0B4-428C-B197-D7810057C96A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC8B5146-A0B4-428C-B197-D7810057C96A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC8B5146-A0B4-428C-B197-D7810057C96A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D4C5E35-61EE-45C4-9ED5-1DB91A9A3F1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D4C5E35-61EE-45C4-9ED5-1DB91A9A3F1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D4C5E35-61EE-45C4-9ED5-1DB91A9A3F1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D4C5E35-61EE-45C4-9ED5-1DB91A9A3F1C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
